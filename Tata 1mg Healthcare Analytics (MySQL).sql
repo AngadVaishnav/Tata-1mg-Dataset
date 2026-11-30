@@ -198,7 +198,6 @@ ORDER BY customer_savings DESC;
 
 
 -- ============================================================================
--- BONUS: HOMEWORK QUERIES (5 Additional Business Problems)
 -- ============================================================================
 
 -- HW1: Pune's express problem - Which hour of the day has highest avg delivery time?
